@@ -1,0 +1,1 @@
+// Friend Concept in C++
